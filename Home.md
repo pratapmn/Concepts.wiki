@@ -1,1 +1,2 @@
 * [Generic problem solving technique](https://github.com/pratapmn/Concepts/wiki/Generic-problem-solving-technique)
+* [Grouping and Subset Problems](https://github.com/pratapmn/Concepts/wiki/Grouping-and-Subset-Problems)
