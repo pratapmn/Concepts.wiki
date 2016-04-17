@@ -10,7 +10,7 @@ Problem is defined as an act of moving from start state to goal state. It can be
     N = NIL
     while(Open not empty && GoalTest(N) is not met){
         Pick Node N from Open{} // Function to pick the optimal N (Like: pick from head)
-        merge(close{}, N)
+        merge(close{}, N) // Mark as visited
         move{} = moveGen(N) // Generates all posible set of moves from N
         filterMoved{} = removeVisited( move{}, open{}+closed{}) // Filter ensures no infinite loop
         parentInfoMove{} = constructPath( filteredMove{}) // Records sequence of moves to get to goal
