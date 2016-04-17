@@ -1,8 +1,8 @@
 # Generic problem solving technique
 Problem is defined as an act of moving from start state to goal state
 It can be solved in two ways
-* Search based solution : No previous information about solution is used
-* Knowledge based solution : Previous trained data is used to reach solution
+1 Search based solution : No previous information about solution is used
+2 Knowledge based solution : Previous trained data is used to reach solution
 
 ##Search based solution
     Open{}
@@ -21,20 +21,20 @@ It can be solved in two ways
 
 
 ##Time Complexity
-*Both BFS and DFS has complexity N
-*Note: BFS every level it searches more nodes than all the previous nodes combined
+ * Both BFS and DFS has complexity N
+> Note: BFS every level it searches more nodes than all the previous nodes combined
 	
 ##Completness
-*BFS works for infitine graph and finite graph
-*DFS works only for finite graphs but for the case of infinite graph it just goes off into one direction and never return
+* BFS works for infinite graph and finite graph
+* DFS works only for finite graphs but for the case of infinite graph it just goes off into one direction and never return
 
 ##Quality of solution
-*BFS scores heavily. It alwasys gived shortest path
-*DFS give solution but might not be the shortest path
+* BFS scores heavily. It alwasys gived shortest path
+* DFS give solution but might not be the shortest path
 	
 ##Size of open list
-*BFS list grows exponentially
-*DFS list grows linearly
+* BFS list grows exponentially
+* DFS list grows linearly
 
 ##Size of closed list (aka Visited list)
-*BFS and DFS has same size
+* BFS and DFS has same size
