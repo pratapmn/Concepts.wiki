@@ -1,8 +1,8 @@
 # Generic problem solving technique
 Problem is defined as an act of moving from start state to goal state
 It can be solved in two ways
-Search based solution : No previous information about solution is used
-Knowledge based solution : Previous trained data is used to reach solution
+1. Search based solution : No previous information about solution is used
+1. Knowledge based solution : Previous trained data is used to reach solution
 
 ##Search based solution
     Open{}
@@ -22,7 +22,7 @@ Knowledge based solution : Previous trained data is used to reach solution
 
 ##Time Complexity
  * Both BFS and DFS has complexity N
-> Note: BFS every level it searches more nodes than all the previous nodes combined
+`Note: BFS every level it searches more nodes than all the previous nodes combined`
 	
 ##Completness
 * BFS works for infinite graph and finite graph
