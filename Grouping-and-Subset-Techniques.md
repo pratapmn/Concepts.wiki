@@ -4,3 +4,10 @@ In this class of problems we need to group items with similar traits.
 * Now figure out a function to return this hash
 * Then use a HashMap to go the grouping by having the hash as the key.
 
+##Algorithm
+    input{}
+    lookup{}
+    foreach item in input{}
+        hash = findUniqueTraitHash( item )
+        Add item lookup at hash
+    return convertToOutput( lookup{} )
