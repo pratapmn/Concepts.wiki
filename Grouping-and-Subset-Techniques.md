@@ -4,6 +4,10 @@ In this class of problems we need to group items with similar traits.
 * Now figure out a function to return this hash
 * Then use a HashMap to go the grouping by having the hash as the key.
 
+##Example problem space
+* Group words that match shift distance
+* Group words which are anagrams
+
 ##Algorithm
     input{}
     lookup{}
