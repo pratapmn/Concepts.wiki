@@ -22,7 +22,7 @@ It can be solved in two ways
 
 ##Time Complexity
  * Both BFS and DFS has complexity N
-`Note: BFS every level it searches more nodes than all the previous nodes combined`
+    `Note: BFS every level it searches more nodes than all the previous nodes combined`
 	
 ##Completness
 * BFS works for infinite graph and finite graph
