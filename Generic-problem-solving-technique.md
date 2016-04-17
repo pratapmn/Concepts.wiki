@@ -3,6 +3,11 @@ Problem is defined as an act of moving from start state to goal state. It can be
 * **Search based solution** : No previous information about solution is used
 * **Knowledge based solution** : Previous trained data is used to reach solution
 
+##Example problem space
+* N Queens problem
+* Lion, Goat, Man, Cabbage crossing river
+* Rubix Cube
+
 ##Search based solution
     Open{}
     Close{}
