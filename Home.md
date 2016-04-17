@@ -1,8 +1,8 @@
 # Generic problem solving technique
 Problem is defined as an act of moving from start state to goal state
 It can be solved in two ways
-1 Search based solution : No previous information about solution is used
-1 Knowledge based solution : Previous trained data is used to reach solution
+1. Search based solution : No previous information about solution is used
+1. Knowledge based solution : Previous trained data is used to reach solution
 
 ##Search based solution
     Open{}
@@ -11,12 +11,12 @@ It can be solved in two ways
     N = NIL
     while(Open not empty && GoalTest(N) is not met){
         Pick Node N from Open{} // some function to pick the optimal N simple one is pick from head
-        merge(close{}, N)
-        move{} = moveGen(N) // Generates all posible set of possible moves from N
-        filterMoved{} = removeVisited ( move{}, open{}+closed{}) // This filter avoids the case of infinite loop
-        parentInfoMove{} = constructPath (filteredMove{}) // This helps get sequence of moves get to goal
-        1. merge(parentInfoMove{}, open{} ) // merge in front is like stack // DFS
-        or  2. merge(open{}, parentInfoMove{} ) // merge in front is like queue // BFS
+        **merge**(close{}, N)
+        move{} = **moveGen**(N) // Generates all posible set of possible moves from N
+        filterMoved{} = **removeVisited** ( move{}, open{}+closed{}) // This filter avoids the case of infinite loop
+        parentInfoMove{} = **constructPath** (filteredMove{}) // This helps get sequence of moves get to goal
+        1. **merge**(parentInfoMove{}, open{} ) // merge in front is like stack // DFS
+        or  2. **merge**(open{}, parentInfoMove{} ) // merge in front is like queue // BFS
     }
 
 
