@@ -14,8 +14,8 @@ Problem is defined as an act of moving from start state to goal state. It can be
         move{} = moveGen(N) // Generates all posible set of moves from N
         filterMoved{} = removeVisited( move{}, open{}+closed{}) // Filter ensures no infinite loop
         parentInfoMove{} = constructPath( filteredMove{}) // Records sequence of moves to get to goal
-        1. merge( parentInfoMove{}, open{} ) // Merge in front is like stack // DFS
-        or  2. merge( open{}, parentInfoMove{} ) // merge in front is like queue // BFS
+        1. merge( parentInfoMove{}, open{} ) // Merge at front is like stack // DFS
+        or  2. merge( open{}, parentInfoMove{} ) // merge at back is like queue // BFS
     }
 
 
