@@ -1,7 +1,7 @@
 # Generic problem solving technique
 Problem is defined as an act of moving from start state to goal state. It can be solved in two ways
-* Search based solution : No previous information about solution is used
-* Knowledge based solution : Previous trained data is used to reach solution
+* **Search based solution** : No previous information about solution is used
+* **Knowledge based solution** : Previous trained data is used to reach solution
 
 ##Search based solution
     Open{}
