@@ -9,18 +9,20 @@ Problem is defined as an act of moving from start state to goal state. It can be
 * Rubix Cube
 
 ##Search based solution
-    Open{}
-    Close{}
-    Add S node to Open{}
+    Open{{}}
+    Close{{}}
+    Add {S, NIL} node to Open{}
     N = NIL
     while(Open not empty && GoalTest(N) is not met){
-        Pick Node N from Open{} // Function to pick the optimal N (Like: pick from head)
-        merge(close{}, N) // Mark as visited
+        Pick head Node {N,P} from Open{} // Here P is parent used to get solution path
+        merge(close{}, {N,P}) // Mark as visited
         move{} = moveGen(N) // Generates all posible set of moves from N
         filterMoved{} = removeVisited( move{}, open{}+closed{}) // Filter ensures no infinite loop
         parentInfoMove{} = constructPath( filteredMove{}) // Records sequence of moves to get to goal
-        1. merge( parentInfoMove{}, open{} ) // Merge at front is like stack // DFS
-        or  2. merge( open{}, parentInfoMove{} ) // merge at back is like queue // BFS
+            merge( parentInfoMove{}, open{} ) // Merge at front is like stack // DFS
+        or  merge( open{}, parentInfoMove{} ) // merge at back is like queue // BFS
+        or  merge( sortH(parentInfoMove{}), open{} ) // sort on heuristic function H. 
+                            // basically open is used as priority Queue with sorting on heuristic function H
     }
 
 
